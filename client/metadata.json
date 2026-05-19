@@ -1,0 +1,8 @@
+{
+  "name": "Harvest Hub: Local Farmer Market",
+  "description": "A direct-to-consumer agriculture marketplace connecting local farmers with families for fresh, organic produce.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
